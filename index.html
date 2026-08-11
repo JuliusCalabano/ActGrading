@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <form action="https://docs.google.com/forms/d/e/1FAIpQLSfomr8FJkuERIW1VeEXug12pCLr0rvwGj_jF_gXmyxlm17uWQ/formResponse"
+    method="POST"
+    target="hidden_iframe"
+    onsubmit="submitted()">
+
+        <label>Name/ Group Name</label>
+        <input type="text" name="entry.879257506" required>
+
+        <label>Score</label>
+        <input type="text" name="entry.1871836424">
+
+        <label>Score</label>
+        <input type="text" name="entry.1410910299">
+
+        <label>Score</label>
+        <input type="text" name="entry.1992363286">
+
+        <label>Score</label>
+        <input type="text" name="entry.481868145">
+        
+        <label>Score</label>
+        <input type="text" name="entry.2120923623">
+
+        <label>Score</label>
+        <input type="text" name="entry.1988664743">
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    
+    <!-- 
+    https://docs.google.com/forms/d/e/1FAIpQLSfomr8FJkuERIW1VeEXug12pCLr0rvwGj_jF_gXmyxlm17uWQ/
+    entry.879257506=Name&
+    entry.1871836424=1&
+    entry.1410910299=2&
+    entry.1992363286=3&
+    entry.481868145=4&
+    entry.2120923623=5&
+    entry.1988664743=6 -->
+
+
+
+    <iframe name="hidden_iframe" style="display:none;"></iframe>
+
+    <p id="msg" style="display:none;color:green;">
+    ✅ Response Submitted!
+    </p>
+
+<script>
+function submitted(){
+ const msg = document.getElementById("msg");
+    msg.style.display = "block";
+
+    setTimeout(function(){
+        msg.style.display = "none";
+    }, 2000);
+}
+</script>
+</body>
+</html>
+
